@@ -1,4 +1,14 @@
-## Hi there 👋
+# Yujie Lao
+
+I am a student at Nanjing University (NJU), China.
+
+## Research Interests
+- Machine Learning
+- Deep Learning
+- Artificial Intelligence
+
+## Contact
+Email: 241880351@smail.nju.edu.cn
 
 <!--
 **LYJ927/LYJ927** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
